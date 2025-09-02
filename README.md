@@ -1,16 +1,16 @@
-# DATAGEN (Previously AI-Data-Analysis-MultiAgent)
+# AI-DATAGEN (Previously AI-Data-Analysis-MultiAgent)
 
-![DATAGEN Banner](DATAGEN.jpg "DATAGEN Banner")
+![AI-DATAGEN Banner](DATAGEN.jpg "AI-DATAGEN Banner")
 
-## About DATAGEN
-DATAGEN is a powerful brand name that represents our vision of leveraging artificial intelligence technology for data generation and analysis. The name combines "DATA" and "GEN"(generation), perfectly embodying the core functionality of this project - automated data analysis and research through a multi-agent system.
+## About AI-DATAGEN
+AI-DATAGEN is a powerful brand name that represents our vision of leveraging artificial intelligence technology for data generation and analysis. The name combines "DATA" and "GEN"(generation), perfectly embodying the core functionality of this project - automated data analysis and research through a multi-agent system.
 
-Visit us at [DATAGEN Digital](https://datagen.digital/)(website under development) to learn more about our vision and services.
+Visit us at [AI-DATAGEN Digital](https://datagen.digital/)(website under development) to learn more about our vision and services.
 
 ![System Architecture](Architecture.png)
 ## Overview
 
-DATAGEN is an advanced AI-powered data analysis and research platform that utilizes multiple specialized agents to streamline tasks such as data analysis, visualization, and report generation. Our platform leverages cutting-edge technologies including LangChain, OpenAI's GPT models, and LangGraph to handle complex research processes, integrating diverse AI architectures for optimal performance.
+AI-DATAGEN is an advanced AI-powered data analysis and research platform that utilizes multiple specialized agents to streamline tasks such as data analysis, visualization, and report generation. Our platform leverages cutting-edge technologies including LangChain, OpenAI's GPT models, and LangGraph to handle complex research processes, integrating diverse AI architectures for optimal performance.
 
 ## Key Features
 
@@ -42,9 +42,9 @@ DATAGEN is an advanced AI-powered data analysis and research platform that utili
   - Automated resource optimization
   - Real-time performance monitoring
 
-## Why DATAGEN Stands Out
+## Why AI-DATAGEN Stands Out
 
-DATAGEN revolutionizes data analysis through its innovative multi-agent architecture and intelligent automation capabilities:
+AI-DATAGEN revolutionizes data analysis through its innovative multi-agent architecture and intelligent automation capabilities:
 
 1. **Advanced Multi-Agent System**
    - Specialized agents working in harmony
